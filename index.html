@@ -1,1 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<!-- ===== LAYER 1 : HEADER ===== -->
+<header class="header">
+    <div class="logo">LOGO</div>
+
+    <nav class="nav">
+        <a href="#">About Me</a>
+        <a href="#">Skill</a>
+        <a href="#">Project</a>
+        <a href="#">Blog</a>
+    </nav>
+
+    <button class="btn-download">Download CV</button>
+</header>
+
+<!-- ===== LAYER 2 : HERO ===== -->
+<section class="hero">
+    <div class="hero-img"></div>
+    <div class="hero-text">
+        <h1>"Code is poetry, logic is art."</h1>
+        <p>Seorang programmer yang membangun solusi digital modern.</p>
+    </div>
+</section>
+
+<!-- ===== LAYER 3 : PROJECT ===== -->
+<section class="project">
+    <h2>My Projects</h2>
+
+    <div class="slider">
+        <button class="arrow" onclick="prevProject()">&#9664;</button>
+
+        <div class="project-box">
+            <h3 id="project-title"></h3>
+            <div class="project-image"></div>
+            <p id="project-desc"></p>
+        </div>
+
+        <button class="arrow" onclick="nextProject()">&#9654;</button>
+    </div>
+</section>
+
+<!-- ===== LAYER 4 : SKILL ===== -->
+<section class="skill">
+    <h2>My Skills</h2>
+
+    <div class="skill-container">
+        <div class="skill-card" onclick="showSkill('HTML', 'Bahasa markup untuk struktur website')">
+            <div class="skill-img"></div>
+            <p>HTML</p>
+        </div>
+
+        <div class="skill-card" onclick="showSkill('CSS', 'Mengatur tampilan dan layout website')">
+            <div class="skill-img"></div>
+            <p>CSS</p>
+        </div>
+
+        <div class="skill-card" onclick="showSkill('JavaScript', 'Membuat website interaktif dan dinamis')">
+            <div class="skill-img"></div>
+            <p>JavaScript</p>
+        </div>
+    </div>
+</section>
+
+<!-- ===== LAYER 5 : CONTACT ===== -->
+<footer class="contact">
+    <h3>Contact Me</h3>
+    <p>Email : example@email.com</p>
+    <p>Instagram : @example</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
